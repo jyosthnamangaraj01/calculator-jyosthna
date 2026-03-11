@@ -1,0 +1,15 @@
+.btn {
+      padding: 10px;
+      background: #e5e7eb;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .clr-btn {
+      background-color: rgb(219, 79, 79);
+    }
+
+    .btn:hover {
+      background: #d1d5db;
+    }
